@@ -1,0 +1,76 @@
+{
+  "id": "sweep",
+  "rows": [
+    {
+      "status": 200,
+      "result": "HTTP 200 in 22 ms",
+      "server": "alive"
+    },
+    {
+      "status": 400,
+      "result": "no response (ECONNRESET) after 151 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 401,
+      "result": "no response (ECONNRESET) after 146 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 403,
+      "result": "no response (ECONNRESET) after 151 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 404,
+      "result": "no response (ECONNRESET) after 146 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 407,
+      "result": "HTTP 500 in 23 ms",
+      "server": "alive"
+    },
+    {
+      "status": 429,
+      "result": "no response (ECONNRESET) after 152 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 500,
+      "result": "no response (ECONNRESET) after 147 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 502,
+      "result": "no response (ECONNRESET) after 150 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 503,
+      "result": "no response (ECONNRESET) after 149 ms",
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "status": 504,
+      "result": "no response (ECONNRESET) after 152 ms",
+      "server": "EXITED, code 3221226505"
+    }
+  ],
+  "env": {
+    "date": "2026-11-22T02:24:29.745Z",
+    "node": "v24.16.0",
+    "platform": "Windows_NT 10.0.26300 x64",
+    "packages": {
+      "@angular/core": "22.3.0",
+      "@angular/common": "22.3.0",
+      "@angular/ssr": "22.3.0",
+      "@angular/build": "22.3.0",
+      "express": "5.3.0",
+      "finalhandler": "2.1.1",
+      "zone.js": "0.16.3",
+      "fastify": "5.12.8",
+      "@sentry/node": "11.16.0"
+    }
+  }
+}

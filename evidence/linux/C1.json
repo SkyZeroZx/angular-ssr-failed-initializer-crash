@@ -1,0 +1,132 @@
+{
+  "id": "C1",
+  "title": "Control. CommonEngine shape (as L5), API process stopped: connection refused, status 0",
+  "command": [
+    "node",
+    "dist/legacy/server/server.mjs"
+  ],
+  "steps": [
+    {
+      "label": "visitor, API answers 200",
+      "result": {
+        "outcome": "response",
+        "status": 200,
+        "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 955\r\nETag: W/\"3bb-hb8sX4KdYjyXAmClckwR30552/s\"\r\nDate: Sun, 22 Nov 2026 02:24:52 GMT\r\nConnection: close",
+        "body": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script></body></html>",
+        "ms": 90
+      },
+      "server": "alive"
+    },
+    {
+      "label": "one request, API stopped",
+      "result": {
+        "outcome": "response",
+        "status": 500,
+        "headers": "HTTP/1.1 500 Internal Server Error\r\nX-Powered-By: Express\r\nContent-Security-Policy: default-src 'none'\r\nX-Content-Type-Options: nosniff\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 142\r\nDate: Sun, 22 Nov 2026 02:24:52 GMT\r\nConnection: close",
+        "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>[object Object]</pre>\n</body>\n</html>\n",
+        "ms": 13
+      },
+      "server": "alive"
+    },
+    {
+      "label": "next visitor, API answers 200 again",
+      "result": {
+        "outcome": "response",
+        "status": 200,
+        "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 955\r\nETag: W/\"3bb-hb8sX4KdYjyXAmClckwR30552/s\"\r\nDate: Sun, 22 Nov 2026 02:24:57 GMT\r\nConnection: close",
+        "body": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script></body></html>",
+        "ms": 17
+      },
+      "server": "alive"
+    }
+  ],
+  "serverLog": [
+    "Node Express server listening on http://localhost:4000",
+    "ERROR or {",
+    "  headers: e {",
+    "    headers: Map(0) {},",
+    "    normalizedNames: Map(0) {},",
+    "    lazyInit: undefined,",
+    "    lazyUpdate: null",
+    "  },",
+    "  status: 0,",
+    "  statusText: 'Unknown Error',",
+    "  url: 'http://127.0.0.1:4401/api/user',",
+    "  ok: false,",
+    "  type: undefined,",
+    "  redirected: undefined,",
+    "  responseType: undefined,",
+    "  name: 'HttpErrorResponse',",
+    "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 0 undefined',",
+    "  error: TypeError: fetch failed",
+    "      at node:internal/deps/undici/undici:14902:13",
+    "      at l.invoke (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:8078)",
+    "      at Cn.run (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:2684)",
+    "      at file:///<root>/dist/legacy/server/polyfills.server.mjs:4:575",
+    "      at l.invokeTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:8703)",
+    "      at Cn.runTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:3324)",
+    "      at ce (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:10993)",
+    "      at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {",
+    "    [cause]: Error: connect ECONNREFUSED 127.0.0.1:4401",
+    "        at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16) {",
+    "      errno: -111,",
+    "      code: 'ECONNREFUSED',",
+    "      syscall: 'connect',",
+    "      address: '127.0.0.1',",
+    "      port: 4401",
+    "    }",
+    "  }",
+    "}",
+    "or {",
+    "  headers: e {",
+    "    headers: Map(0) {},",
+    "    normalizedNames: Map(0) {},",
+    "    lazyInit: undefined,",
+    "    lazyUpdate: null",
+    "  },",
+    "  status: 0,",
+    "  statusText: 'Unknown Error',",
+    "  url: 'http://127.0.0.1:4401/api/user',",
+    "  ok: false,",
+    "  type: undefined,",
+    "  redirected: undefined,",
+    "  responseType: undefined,",
+    "  name: 'HttpErrorResponse',",
+    "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 0 undefined',",
+    "  error: TypeError: fetch failed",
+    "      at node:internal/deps/undici/undici:14902:13",
+    "      at l.invoke (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:8078)",
+    "      at Cn.run (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:2684)",
+    "      at file:///<root>/dist/legacy/server/polyfills.server.mjs:4:575",
+    "      at l.invokeTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:8703)",
+    "      at Cn.runTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:3324)",
+    "      at ce (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:10993)",
+    "      at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {",
+    "    [cause]: Error: connect ECONNREFUSED 127.0.0.1:4401",
+    "        at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16) {",
+    "      errno: -111,",
+    "      code: 'ECONNREFUSED',",
+    "      syscall: 'connect',",
+    "      address: '127.0.0.1',",
+    "      port: 4401",
+    "    }",
+    "  }",
+    "}"
+  ],
+  "env": {
+    "date": "2026-11-22T02:24:49.911Z",
+    "node": "v22.22.0",
+    "platform": "Linux 6.18.58.1-microsoft-standard-WSL2 x64",
+    "packages": {
+      "@angular/core": "22.3.0",
+      "@angular/common": "22.3.0",
+      "@angular/ssr": "22.3.0",
+      "@angular/build": "22.3.0",
+      "express": "5.3.0",
+      "finalhandler": "2.1.1",
+      "zone.js": "0.16.3",
+      "fastify": "5.12.8",
+      "@sentry/node": "11.16.0"
+    }
+  }
+}

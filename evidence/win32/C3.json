@@ -1,0 +1,178 @@
+{
+  "id": "C3",
+  "title": "Control. Current template with zone.js, nothing else in the process",
+  "command": [
+    "node",
+    "dist/modern-zone/server/server.mjs"
+  ],
+  "steps": [
+    {
+      "label": "visitor, API answers 200",
+      "result": {
+        "outcome": "response",
+        "status": 200,
+        "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:23:52 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+        "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+        "ms": 129
+      },
+      "server": "alive"
+    },
+    {
+      "label": "one request, API answers 503",
+      "result": {
+        "outcome": "timeout",
+        "timeoutMs": 5000,
+        "ms": 5007
+      },
+      "server": "alive"
+    },
+    {
+      "label": "5 visitors in flight at that moment",
+      "results": [
+        {
+          "outcome": "response",
+          "status": 200,
+          "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:23:54 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+          "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+          "ms": 1539
+        },
+        {
+          "outcome": "response",
+          "status": 200,
+          "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:23:54 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+          "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+          "ms": 1539
+        },
+        {
+          "outcome": "response",
+          "status": 200,
+          "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:23:54 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+          "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+          "ms": 1539
+        },
+        {
+          "outcome": "response",
+          "status": 200,
+          "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:23:54 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+          "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+          "ms": 1539
+        },
+        {
+          "outcome": "response",
+          "status": 200,
+          "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:23:54 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+          "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+          "ms": 1540
+        }
+      ],
+      "server": "alive"
+    },
+    {
+      "label": "next visitor, API answers 200 again",
+      "result": {
+        "outcome": "response",
+        "status": 200,
+        "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\ncontent-type: text/html;charset=UTF-8\r\nDate: Sun, 22 Nov 2026 02:24:01 GMT\r\nConnection: close\r\nTransfer-Encoding: chunked",
+        "body": "4c6\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></noscript></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script><script>document.querySelectorAll('link[data-beasties-media]').forEach(function(l){l.media=l.getAttribute('data-beasties-media');l.removeAttribute('data-beasties-media')})</script></body></html>\r\n0\r\n\r\n",
+        "ms": 19
+      },
+      "server": "alive"
+    }
+  ],
+  "serverLog": [
+    "Node Express server listening on http://localhost:4000",
+    "ERROR nr {",
+    "  headers: e {",
+    "    headers: Map(6) {",
+    "      'connection' => [Array],",
+    "      'content-length' => [Array],",
+    "      'content-type' => [Array],",
+    "      'date' => [Array],",
+    "      'etag' => [Array],",
+    "      'keep-alive' => [Array]",
+    "    },",
+    "    normalizedNames: Map(6) {",
+    "      'connection' => 'connection',",
+    "      'content-length' => 'content-length',",
+    "      'content-type' => 'content-type',",
+    "      'date' => 'date',",
+    "      'etag' => 'etag',",
+    "      'keep-alive' => 'keep-alive'",
+    "    },",
+    "    lazyInit: undefined,",
+    "    lazyUpdate: null",
+    "  },",
+    "  status: 503,",
+    "  statusText: 'Service Unavailable',",
+    "  url: 'http://127.0.0.1:4401/api/user',",
+    "  ok: false,",
+    "  type: undefined,",
+    "  redirected: false,",
+    "  responseType: 'basic',",
+    "  name: 'HttpErrorResponse',",
+    "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+    "  error: { error: 'status 503' }",
+    "}",
+    "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+    "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+    "    at a (file:///<root>/dist/modern-zone/server/server.mjs:66:1257)",
+    "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+    "    at e (file:///<root>/dist/modern-zone/server/server.mjs:51:424797)",
+    "    at a (file:///<root>/dist/modern-zone/server/server.mjs:51:424353)",
+    "    at l (file:///<root>/dist/modern-zone/server/server.mjs:51:423538)",
+    "    at IncomingMessage.<anonymous> (file:///<root>/dist/modern-zone/server/server.mjs:51:423820)",
+    "    at l.invokeTask (file:///<root>/dist/modern-zone/server/polyfills.server.mjs:3:8703)",
+    "    at Cn.runTask (file:///<root>/dist/modern-zone/server/polyfills.server.mjs:3:3324)",
+    "    at invokeTask (file:///<root>/dist/modern-zone/server/polyfills.server.mjs:3:9931) {",
+    "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+    "}",
+    "nr {",
+    "  headers: e {",
+    "    headers: Map(6) {",
+    "      'connection' => [Array],",
+    "      'content-length' => [Array],",
+    "      'content-type' => [Array],",
+    "      'date' => [Array],",
+    "      'etag' => [Array],",
+    "      'keep-alive' => [Array]",
+    "    },",
+    "    normalizedNames: Map(6) {",
+    "      'connection' => 'connection',",
+    "      'content-length' => 'content-length',",
+    "      'content-type' => 'content-type',",
+    "      'date' => 'date',",
+    "      'etag' => 'etag',",
+    "      'keep-alive' => 'keep-alive'",
+    "    },",
+    "    lazyInit: undefined,",
+    "    lazyUpdate: null",
+    "  },",
+    "  status: 503,",
+    "  statusText: 'Service Unavailable',",
+    "  url: 'http://127.0.0.1:4401/api/user',",
+    "  ok: false,",
+    "  type: undefined,",
+    "  redirected: false,",
+    "  responseType: 'basic',",
+    "  name: 'HttpErrorResponse',",
+    "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+    "  error: { error: 'status 503' }",
+    "}"
+  ],
+  "env": {
+    "date": "2026-11-22T02:23:45.091Z",
+    "node": "v24.16.0",
+    "platform": "Windows_NT 10.0.26300 x64",
+    "packages": {
+      "@angular/core": "22.3.0",
+      "@angular/common": "22.3.0",
+      "@angular/ssr": "22.3.0",
+      "@angular/build": "22.3.0",
+      "express": "5.3.0",
+      "finalhandler": "2.1.1",
+      "zone.js": "0.16.3",
+      "fastify": "5.12.8",
+      "@sentry/node": "11.16.0"
+    }
+  }
+}

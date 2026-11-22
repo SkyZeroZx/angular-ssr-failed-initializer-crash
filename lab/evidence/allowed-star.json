@@ -1,0 +1,216 @@
+{
+  "legacy": [
+    {
+      "id": "star-admin",
+      "note": "any host, any port",
+      "sent": {
+        "Host": "127.0.0.1:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "ECONNRESET",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "127.0.0.1:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "EXITED code 1",
+      "serverLog": [
+        "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+        "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+        "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+        "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+        "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+        "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+        "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+        "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+        "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+        "}",
+        "Node.js v24.16.0"
+      ]
+    },
+    {
+      "id": "star-tls",
+      "note": "the TLS port",
+      "sent": {
+        "Host": "127.0.0.1:4443",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "ECONNRESET",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4443,
+          "host": "127.0.0.1:4443",
+          "uri": "/assets/config.json",
+          "status": 400
+        }
+      ],
+      "process": "EXITED code 1",
+      "serverLog": [
+        "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+        "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+        "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+        "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+        "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+        "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+        "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+        "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+        "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+        "}",
+        "Node.js v24.16.0"
+      ]
+    },
+    {
+      "id": "star-ok",
+      "note": "a service that answers 200 (control)",
+      "sent": {
+        "Host": "127.0.0.1:4502",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-serve",
+      "outboundHits": [
+        {
+          "port": 4502,
+          "host": "127.0.0.1:4502",
+          "uri": "/assets/config.json",
+          "status": 200
+        }
+      ],
+      "process": "alive",
+      "serverLog": []
+    },
+    {
+      "id": "star-evil",
+      "note": "a name that does not resolve",
+      "sent": {
+        "Host": "evil.test:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 500",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>[object Object]</pre>\n</body>\n</html>\n",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://evil.test:4500/assets/config.json: 0 undefined',",
+        "  error: [TypeError: fetch failed] {",
+        "    [cause]: Error: getaddrinfo ENOTFOUND evil.test"
+      ]
+    }
+  ],
+  "fastify": [
+    {
+      "id": "star-admin",
+      "note": "any host, any port",
+      "sent": {
+        "Host": "127.0.0.1:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "{\"headers\":{\"headers\":{},\"normalizedNames\":{},\"lazyUpdate\":null},\"status\":403,\"statusText\":\"Forbidden\",\"url\":\"http://127.0.0.1:4500/assets/config.json\",\"ok\":false,\"redirected\":false,\"responseType\":\"basic\",\"name\":\"HttpErrorResponse\",\"message\":\"Http failure response for http://127.0.0.1:4500/assets/config.json: 403 Forbidden\",\"error\":{\"service\":\"internal-admin\",\"secret\":\"LAB-FLAG-4500\",\"note\":\"shoul",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "127.0.0.1:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "star-tls",
+      "note": "the TLS port",
+      "sent": {
+        "Host": "127.0.0.1:4443",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "{\"headers\":{\"headers\":{},\"normalizedNames\":{},\"lazyUpdate\":null},\"status\":400,\"statusText\":\"Bad Request\",\"url\":\"http://127.0.0.1:4443/assets/config.json\",\"ok\":false,\"redirected\":false,\"responseType\":\"basic\",\"name\":\"HttpErrorResponse\",\"message\":\"Http failure response for http://127.0.0.1:4443/assets/config.json: 400 Bad Request\",\"error\":\"<html>\\r\\n<head><title>400 The plain HTTP request was sent to",
+      "outboundHits": [
+        {
+          "port": 4443,
+          "host": "127.0.0.1:4443",
+          "uri": "/assets/config.json",
+          "status": 400
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4443/assets/config.json: 400 Bad Request',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "star-ok",
+      "note": "a service that answers 200 (control)",
+      "sent": {
+        "Host": "127.0.0.1:4502",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "493\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.cs",
+      "outboundHits": [
+        {
+          "port": 4502,
+          "host": "127.0.0.1:4502",
+          "uri": "/assets/config.json",
+          "status": 200
+        }
+      ],
+      "process": "alive",
+      "serverLog": []
+    },
+    {
+      "id": "star-evil",
+      "note": "a name that does not resolve",
+      "sent": {
+        "Host": "evil.test:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "{\"headers\":{\"headers\":{},\"normalizedNames\":{},\"lazyUpdate\":null},\"status\":0,\"statusText\":\"Unknown Error\",\"url\":\"http://evil.test:4500/assets/config.json\",\"ok\":false,\"name\":\"HttpErrorResponse\",\"message\":\"Http failure response for http://evil.test:4500/assets/config.json: 0 undefined\",\"error\":{}}",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://evil.test:4500/assets/config.json: 0 undefined',",
+        "  error: [TypeError: fetch failed] {",
+        "    [cause]: Error: getaddrinfo ENOTFOUND evil.test"
+      ]
+    }
+  ]
+}

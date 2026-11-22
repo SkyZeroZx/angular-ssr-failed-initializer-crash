@@ -1,0 +1,132 @@
+{
+  "id": "L5",
+  "title": "CommonEngine server file, application builder without outputMode, zone.js first",
+  "command": [
+    "node",
+    "dist/legacy/server/server.mjs"
+  ],
+  "steps": [
+    {
+      "label": "visitor, API answers 200",
+      "result": {
+        "outcome": "response",
+        "status": 200,
+        "headers": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 955\r\nETag: W/\"3bb-hb8sX4KdYjyXAmClckwR30552/s\"\r\nDate: Sun, 22 Nov 2026 02:24:25 GMT\r\nConnection: close",
+        "body": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-server-context=\"ssr\"><router-outlet></router-outlet><app-product ngh=\"0\"><h1>Product 42</h1></app-product><!----></app-root>\n  <script src=\"polyfills-LVNOU2XZ.js\" type=\"module\"></script><script src=\"main-G7IJ3GCZ.js\" type=\"module\"></script>\n\n<script id=\"ng-state\" type=\"application/json\">{\"b4da207ded8146656b02ccbe2f735cb95e155cf3dce2b107ae97f7dd4df27a9f\":{\"b\":{\"id\":1,\"name\":\"Ada\"},\"h\":{},\"s\":200,\"st\":\"OK\",\"u\":\"http:\\u002F\\u002F127.0.0.1:4401\\u002Fapi\\u002Fuser\",\"rt\":\"json\"},\"__nghData__\":[{},{\"c\":{\"0\":[{\"i\":\"c2319150892\",\"r\":1}]}}]}</script></body></html>",
+        "ms": 85
+      },
+      "server": "alive"
+    },
+    {
+      "label": "one request, API answers 503",
+      "result": {
+        "outcome": "ECONNRESET",
+        "ms": 160
+      },
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "label": "5 visitors in flight at that moment",
+      "results": [
+        {
+          "outcome": "ECONNRESET",
+          "ms": 466
+        },
+        {
+          "outcome": "ECONNRESET",
+          "ms": 466
+        },
+        {
+          "outcome": "ECONNRESET",
+          "ms": 466
+        },
+        {
+          "outcome": "ECONNRESET",
+          "ms": 466
+        },
+        {
+          "outcome": "ECONNRESET",
+          "ms": 466
+        }
+      ],
+      "server": "EXITED, code 3221226505"
+    },
+    {
+      "label": "next visitor, API answers 200 again",
+      "result": {
+        "outcome": "ECONNREFUSED",
+        "ms": 0
+      },
+      "server": "EXITED, code 3221226505"
+    }
+  ],
+  "serverLog": [
+    "Node Express server listening on http://localhost:4000",
+    "ERROR or {",
+    "  headers: e {",
+    "    headers: Map(6) {",
+    "      'connection' => [Array],",
+    "      'content-length' => [Array],",
+    "      'content-type' => [Array],",
+    "      'date' => [Array],",
+    "      'etag' => [Array],",
+    "      'keep-alive' => [Array]",
+    "    },",
+    "    normalizedNames: Map(6) {",
+    "      'connection' => 'connection',",
+    "      'content-length' => 'content-length',",
+    "      'content-type' => 'content-type',",
+    "      'date' => 'date',",
+    "      'etag' => 'etag',",
+    "      'keep-alive' => 'keep-alive'",
+    "    },",
+    "    lazyInit: undefined,",
+    "    lazyUpdate: null",
+    "  },",
+    "  status: 503,",
+    "  statusText: 'Service Unavailable',",
+    "  url: 'http://127.0.0.1:4401/api/user',",
+    "  ok: false,",
+    "  type: undefined,",
+    "  redirected: false,",
+    "  responseType: 'basic',",
+    "  name: 'HttpErrorResponse',",
+    "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+    "  error: { error: 'status 503' }",
+    "}",
+    "file:///<root>/dist/legacy/server/polyfills.server.mjs:3",
+    "var Wt=(f=>typeof require<\"u\"?require:typeof Proxy<\"u\"?new Proxy(f,{get:(u,t)=>(typeof require<\"u\"?require:u)[t]}):f)(function(f){if(typeof require<\"u\")return require.apply(this,arguments);throw Error('Dynamic require of \"'+f+'\" is not supported')});var qo=Object.defineProperty,ei=Object.getOwnPropertySymbols,Fo=Object.prototype.hasOwnProperty,Po=Object.prototype.propertyIsEnumerable,kn=(f,u,t)=>u in f?qo(f,u,{enumerable:!0,configurable:!0,writable:!0,value:t}):f[u]=t,Bo=(f,u)=>{for(var t in u||(u={}))Fo.call(u,t)&&kn(f,t,u[t]);if(ei)for(var t of ei(u))Po.call(u,t)&&kn(f,t,u[t]);return f},Wr=(f=>typeof Wt<\"u\"?Wt:typeof Proxy<\"u\"?new Proxy(f,{get:(u,t)=>(typeof Wt<\"u\"?Wt:u)[t]}):f)(function(f){if(typeof Wt<\"u\")return Wt.apply(this,arguments);throw Error('Dynamic require of \"'+f+'\" is not supported')}),be=(f,u,t)=>(kn(f,typeof u!=\"symbol\"?u+\"\":u,t),t),Qe=globalThis;function $e(f){let u=Qe.__Zone_symbol_prefix;return(typeof u==\"string\"?u:\"__zone_symbol__\")+f}function Uo(){let f=Qe.performance;function u(G){f&&f.mark&&f.mark(G)}function t(G,L){f&&f.measure&&f.measure(G,L)}u(\"Zone\");let r=class Cn{constructor(L,A){be(this,\"_parent\"),be(this,\"_name\"),be(this,\"_properties\"),be(this,\"_zoneDelegate\"),this._parent=L,this._name=A?A.name||\"unnamed\":\"<root>\",this._properties=A&&A.properties||{},this._zoneDelegate=new l(this,this._parent&&this._parent._zoneDelegate,A)}static assertZonePatched(){if(Qe.Promise!==_.ZoneAwarePromise)throw new Error(\"Zone.js has detected that ZoneAwarePromise `(window|global).Promise` has been overwritten.\\nMost likely cause is that a Promise polyfill has been loaded after Zone.js (Polyfilling Promise api is not necessary when zone.js is loaded. If you must load one, do so before loading zone.js.)\")}static get root(){let L=Cn.current;for(;L.parent;)L=L.parent;return L}static get current(){return s.zone}static get currentTask(){return g}static __load_patch(L,A,M=!1){if(Object.hasOwn(_,L)){let x=Qe[$e(\"forceDuplicateZoneCheck\")]===!0;if(!M&&x)throw Error(\"Already loaded patch: \"+L)}else if(!Qe[\"__Zone_disable_\"+L]){let x=\"Zone:\"+L;u(x),_[L]=A(Qe,Cn,e),t(x,x)}}get parent(){return this._parent}get name(){return this._name}get(L){let A=this.getZoneWith(L);if(A)return A._properties[L]}getZoneWith(L){let A=this;for(;A;){if(Object.hasOwn(A._properties,L))return A;A=A._parent}return null}fork(L){if(!L)throw new Error(\"ZoneSpec required!\");return this._zoneDelegate.fork(this,L)}wrap(L,A){if(typeof L!=\"function\")throw new Error(\"Expecting function got: \"+L);let M=this._zoneDelegate.intercept(this,L,A),x=this;return function(){return x.runGuarded(M,this,arguments,A)}}run(L,A,M,x){s={parent:s,zone:this};try{return this._zoneDelegate.invoke(this,L,A,M,x)}finally{s=s.parent}}runGuarded(L,A=null,M,x){s={parent:s,zone:this};try{try{return this._zoneDelegate.invoke(this,L,A,M,x)}catch(w){if(this._zoneDelegate.handleError(this,w))throw w}}finally{s=s.parent}}runTask(L,A,M){if(L.zone!=this)throw new Error(\"A task can only be run in the zone of creation! (Creation: \"+(L.zone||V).name+\"; Execution: \"+this.name+\")\");let x=L,{type:w,data:{isPeriodic:Y=!1,isRefreshable:le=!1}={}}=L;if(L.state===m&&(w===F||w===R))return;let ue=L.state!=N;ue&&x._transitionTo(N,b);let Ge=g;g=x,s={parent:s,zone:this};try{w==R&&L.data&&!Y&&!le&&(L.cancelFn=void 0);try{return this._zoneDelegate.invokeTask(this,x,A,M)}catch(K){if(this._zoneDelegate.handleError(this,K))throw K}}finally{let K=L.state;if(K!==m&&K!==y)if(w==F||Y||le&&K===E)ue&&x._transitionTo(b,N,E);else{let W=x._zoneDelegates;this._updateTaskCount(x,-1),ue&&x._transitionTo(m,N,m),le&&(x._zoneDelegates=W)}s=s.parent,g=Ge}}scheduleTask(L){if(L.zone&&L.zone!==this){let M=this;for(;M;){if(M===L.zone)throw Error(`can not reschedule task to ${this.name} which is descendants of the original zone ${L.zone.name}`);M=M.parent}}L._transitionTo(E,m);let A=[];L._zoneDelegates=A,L._zone=this;try{L=this._zoneDelegate.scheduleTask(this,L)}catch(M){throw L._transitionTo(y,E,m),this._zoneDelegate.handleError(this,M),M}return L._zoneDelegates===A&&this._updateTaskCount(L,1),L.state==E&&L._transitionTo(b,E),L}scheduleMicroTask(L,A,M,x){return this.scheduleTask(new o(T,L,A,M,x,void 0))}scheduleMacroTask(L,A,M,x,w){return this.scheduleTask(new o(R,L,A,M,x,w))}scheduleEventTask(L,A,M,x,w){return this.scheduleTask(new o(F,L,A,M,x,w))}cancelTask(L){if(L.zone!=this)throw new Error(\"A task can only be cancelled in the zone of creation! (Creation: \"+(L.zone||V).name+\"; Execution: \"+this.name+\")\");if(!(L.state!==b&&L.state!==N)){L._transitionTo(Z,b,N);try{this._zoneDelegate.cancelTask(this,L)}catch(A){throw L._transitionTo(y,Z),this._zoneDelegate.handleError(this,A),A}return this._updateTaskCount(L,-1),L._transitionTo(m,Z),L.runCount=-1,L}}_updateTaskCount(L,A){let M=L._zoneDelegates;A==-1&&(L._zoneDelegates=null);for(let x=0;x<M.length;x++)M[x]._updateTaskCount(L.type,A)}};be(r,\"__symbol__\",$e);let i=r,c={name:\"\",onHasTask:(G,L,A,M)=>G.hasTask(A,M),onScheduleTask:(G,L,A,M)=>G.scheduleTask(A,M),onInvokeTask:(G,L,A,M,x,w)=>G.invokeTask(A,M,x,w),onCancelTask:(G,L,A,M)=>G.cancelTask(A,M)};class l{constructor(L,A,M){be(this,\"_zone\"),be(this,\"_taskCounts\",{microTask:0,macroTask:0,eventTask:0}),be(this,\"_forkDlgt\"),be(this,\"_forkZS\"),be(this,\"_forkCurrZone\"),be(this,\"_interceptDlgt\"),be(this,\"_interceptZS\"),be(this,\"_interceptCurrZone\"),be(this,\"_invokeDlgt\"),be(this,\"_invokeZS\"),be(this,\"_invokeCurrZone\"),be(this,\"_handleErrorDlgt\"),be(this,\"_handleErrorZS\"),be(this,\"_handleErrorCurrZone\"),be(this,\"_scheduleTaskDlgt\"),be(this,\"_scheduleTaskZS\"),be(this,\"_scheduleTaskCurrZone\"),be(this,\"_invokeTaskDlgt\"),be(this,\"_invokeTaskZS\"),be(this,\"_invokeTaskCurrZone\"),be(this,\"_cancelTaskDlgt\"),be(this,\"_cancelTaskZS\"),be(this,\"_cancelTaskCurrZone\"),be(this,\"_hasTaskDlgt\"),be(this,\"_hasTaskDlgtOwner\"),be(this,\"_hasTaskZS\"),be(this,\"_hasTaskCurrZone\"),this._zone=L,this._forkZS=M&&(M&&M.onFork?M:A._forkZS),this._forkDlgt=M&&(M.onFork?A:A._forkDlgt),this._forkCurrZone=M&&(M.onFork?this._zone:A._forkCurrZone),this._interceptZS=M&&(M.onIntercept?M:A._interceptZS),this._interceptDlgt=M&&(M.onIntercept?A:A._interceptDlgt),this._interceptCurrZone=M&&(M.onIntercept?this._zone:A._interceptCurrZone),this._invokeZS=M&&(M.onInvoke?M:A._invokeZS),this._invokeDlgt=M&&(M.onInvoke?A:A._invokeDlgt),this._invokeCurrZone=M&&(M.onInvoke?this._zone:A._invokeCurrZone),this._handleErrorZS=M&&(M.onHandleError?M:A._handleErrorZS),this._handleErrorDlgt=M&&(M.onHandleError?A:A._handleErrorDlgt),this._handleErrorCurrZone=M&&(M.onHandleError?this._zone:A._handleErrorCurrZone),this._scheduleTaskZS=M&&(M.onScheduleTask?M:A._scheduleTaskZS),this._scheduleTaskDlgt=M&&(M.onScheduleTask?A:A._scheduleTaskDlgt),this._scheduleTaskCurrZone=M&&(M.onScheduleTask?this._zone:A._scheduleTaskCurrZone),this._invokeTaskZS=M&&(M.onInvokeTask?M:A._invokeTaskZS),this._invokeTaskDlgt=M&&(M.onInvokeTask?A:A._invokeTaskDlgt),this._invokeTaskCurrZone=M&&(M.onInvokeTask?this._zone:A._invokeTaskCurrZone),this._cancelTaskZS=M&&(M.onCancelTask?M:A._cancelTaskZS),this._cancelTaskDlgt=M&&(M.onCancelTask?A:A._cancelTaskDlgt),this._cancelTaskCurrZone=M&&(M.onCancelTask?this._zone:A._cancelTaskCurrZone),this._hasTaskZS=null,this._hasTaskDlgt=null,this._hasTaskDlgtOwner=null,this._hasTaskCurrZone=null;let x=M&&M.onHasTask,w=A&&A._hasTaskZS;(x||w)&&(this._hasTaskZS=x?M:c,this._hasTaskDlgt=A,this._hasTaskDlgtOwner=this,this._hasTaskCurrZone=this._zone,M.onScheduleTask||(this._scheduleTaskZS=c,this._scheduleTaskDlgt=A,this._scheduleTaskCurrZone=this._zone),M.onInvokeTask||(this._invokeTaskZS=c,this._invokeTaskDlgt=A,this._invokeTaskCurrZone=this._zone),M.onCancelTask||(this._cancelTaskZS=c,this._cancelTaskDlgt=A,this._cancelTaskCurrZone=this._zone))}get zone(){return this._zone}fork(L,A){return this._forkZS?this._forkZS.onFork(this._forkDlgt,this.zone,L,A):new i(L,A)}intercept(L,A,M){return this._interceptZS?this._interceptZS.onIntercept(this._interceptDlgt,this._interceptCurrZone,L,A,M):A}invoke(L,A,M,x,w){return this._invokeZS?this._invokeZS.onInvoke(this._invokeDlgt,this._invokeCurrZone,L,A,M,x,w):A.apply(M,x)}handleError(L,A){return this._handleErrorZS?this._handleErrorZS.onHandleError(this._handleErrorDlgt,this._handleErrorCurrZone,L,A):!0}scheduleTask(L,A){let M=A;if(this._scheduleTaskZS)this._hasTaskZS&&M._zoneDelegates.push(this._hasTaskDlgtOwner),M=this._scheduleTaskZS.onScheduleTask(this._scheduleTaskDlgt,this._scheduleTaskCurrZone,L,A),M||(M=A);else if(A.scheduleFn)A.scheduleFn(A);else if(A.type==T)U(A);else throw new Error(\"Task is missing scheduleFn.\");return M}invokeTask(L,A,M,x){return this._invokeTaskZS?this._invokeTaskZS.onInvokeTask(this._invokeTaskDlgt,this._invokeTaskCurrZone,L,A,M,x):A.callback.apply(M,x)}cancelTask(L,A){let M;if(this._cancelTaskZS)M=this._cancelTaskZS.onCancelTask(this._cancelTaskDlgt,this._cancelTaskCurrZone,L,A);else{if(!A.cancelFn)throw Error(\"Task is not cancelable\");M=A.cancelFn(A)}return M}hasTask(L,A){try{this._hasTaskZS&&this._hasTaskZS.onHasTask(this._hasTaskDlgt,this._hasTaskCurrZone,L,A)}catch(M){this.handleError(L,M)}}_updateTaskCount(L,A){let M=this._taskCounts,x=M[L],w=M[L]=x+A;if(w<0)throw new Error(\"More tasks executed then were scheduled.\");if(x==0||w==0){let Y={microTask:M.microTask>0,macroTask:M.macroTask>0,eventTask:M.eventTask>0,change:L};this.hasTask(this._zone,Y)}}}class o{constructor(L,A,M,x,w,Y){if(be(this,\"type\"),be(this,\"source\"),be(this,\"invoke\"),be(this,\"callback\"),be(this,\"data\"),be(this,\"scheduleFn\"),be(this,\"cancelFn\"),be(this,\"_zone\",null),be(this,\"runCount\",0),be(this,\"_zoneDelegates\",null),be(this,\"_state\",\"notScheduled\"),this.type=L,this.source=A,this.data=x,this.scheduleFn=w,this.cancelFn=Y,!M)throw new Error(\"callback is not defined\");this.callback=M;let le=this;L===F&&x&&x.useG?this.invoke=o.invokeTask:this.invoke=function(){return o.invokeTask.call(Qe,le,this,arguments)}}static invokeTask(L,A,M){L||(L=this),D++;try{return L.runCount++,L.zone.runTask(L,A,M)}finally{try{D===1&&!Qe[k]&&ce()}finally{D--}}}get zone(){return this._zone}get state(){return this._state}cancelScheduleRequest(){this._transitionTo(m,E)}_transitionTo(L,A,M){if(this._state===A||this._state===M)this._state=L,L==m&&(this._zoneDelegates=null);else throw new Error(`${this.type} '${this.source}': can not transition to '${L}', expecting state '${A}'${M?\" or '\"+M+\"'\":\"\"}, was '${this._state}'.`)}toString(){return this.data&&typeof this.data.handleId<\"u\"?this.data.handleId.toString():Object.prototype.toString.call(this)}toJSON(){return{type:this.type,state:this.state,source:this.source,zone:this.zone.name,runCount:this.runCount}}}let d=$e(\"setTimeout\"),h=$e(\"Promise\"),p=$e(\"then\"),k=$e(\"enable_native_microtask_draining\"),j=[],X=!1,te;function $(G){var L;!te&&Qe[h]&&(te=Qe[h].resolve(0)),te?((L=te[p])!=null?L:te.then).call(te,G):Qe[d](G,0)}function U(G){let L=Qe[k],A=L&&j.length===0&&!X,M=!L&&D===0&&j.length===0;(A||M)&&$(ce),G&&j.push(G)}function ce(){if(!X){X=!0;try{for(;j.length;){let G=j;j=[];for(let L of G)try{L.zone.runTask(L,null,null)}catch(A){e.onUnhandledError(A)}}}finally{if(Qe[k])X=!1,e.microtaskDrainDone();else try{e.microtaskDrainDone()}finally{X=!1}}}}let V={name:\"NO ZONE\"},m=\"notScheduled\",E=\"scheduling\",b=\"scheduled\",N=\"running\",Z=\"canceling\",y=\"unknown\",T=\"microTask\",R=\"macroTask\",F=\"eventTask\",_=Object.create(null),e={symbol:$e,currentZoneFrame:()=>s,onUnhandledError:H,microtaskDrainDone:H,scheduleMicroTask:U,showUncaughtError:()=>!i[$e(\"ignoreConsoleErrorUncaughtError\")],patchEventTarget:()=>[],patchOnProperties:H,patchMethod:()=>H,bindArguments:()=>[],patchThen:()=>H,patchMacroTask:()=>H,patchEventPrototype:()=>H,getGlobalObjects:()=>{},ObjectDefineProperty:()=>H,ObjectGetOwnPropertyDescriptor:()=>{},ObjectCreate:()=>{},ArraySlice:()=>[],patchClass:()=>H,wrapWithCurrentZone:()=>H,filterProperties:()=>[],attachOriginToPatched:()=>H,_redefineProperty:()=>H,patchCallbacks:()=>H,nativeScheduleMicroTask:$},s={parent:null,zone:new i(null,null)},g=null,D=0;function H(){}return t(\"Zone\",\"Zone\"),i}var Dn=Object.getOwnPropertyDescriptor,jo=Object.defineProperty,si=Object.getPrototypeOf,Vo=Array.prototype.slice,oi=\"addEventListener\",ci=\"removeEventListener\",Mc=$e(oi),Oc=$e(ci),It=\"true\",Rt=\"false\",Xr=$e(\"\");function Go(f,u){return Zone.current.wrap(f,u)}function li(f,u,t,r,i){return Zone.current.scheduleMacroTask(f,u,t,r,i)}var je=$e,$r=typeof window<\"u\",Jr=$r?window:void 0,rt=$r&&Jr||globalThis,zo=\"removeAttribute\";function Zo(f,u){for(let t=f.length-1;t>=0;t--)typeof f[t]==\"function\"&&(f[t]=Go(f[t],u+\"_\"+t));return f}function Ko(f){return f?f.writable===!1?!1:!(typeof f.get==\"function\"&&typeof f.set>\"u\"):!0}var ui=typeof WorkerGlobalScope<\"u\"&&self instanceof WorkerGlobalScope,fi=!(\"nw\"in rt)&&typeof rt.process<\"u\"&&rt.process.toString()===\"[object process]\",Wo=!fi&&!ui&&!!($r&&Jr.HTMLElement),ti=typeof rt.process<\"u\"&&rt.process.toString()===\"[object process]\"&&!ui&&!!($r&&Jr.HTMLElement),Yr=Object.create(null),Xo=je(\"enable_beforeunload\"),ri=function(f){if(f=f||rt.event,!f)return;let u=Yr[f.type];u||(u=Yr[f.type]=je(\"ON_PROPERTY\"+f.type));let t=this||f.target||rt,r=t[u],i;if(Wo&&t===Jr&&f.type===\"error\"){let c=f;i=r&&r.call(this,c.message,c.filename,c.lineno,c.colno,c.error),i===!0&&f.preventDefault()}else i=r&&r.apply(this,arguments),f.type===\"beforeunload\"&&rt[Xo]&&typeof i==\"string\"?f.returnValue=i:i!=null&&!i&&f.preventDefault();return i};function ni(f,u,t){let r=Dn(f,u);if(!r&&t&&Dn(t,u)&&(r={enumerable:!0,configurable:!0}),!r||!r.configurable)return;let i=je(\"on\"+u+\"patched\");if(Object.hasOwn(f,i)&&f[i])return;delete r.writable,delete r.value;let c=r.get,l=r.set,o=u.slice(2),d=Yr[o];d||(d=Yr[o]=je(\"ON_PROPERTY\"+o)),r.set=function(h){let p=this;if(!p&&f===rt&&(p=rt),!p)return;typeof p[d]==\"function\"&&p.removeEventListener(o,ri),l?.call(p,null),p[d]=h,typeof h==\"function\"&&p.addEventListener(o,ri,!1)},r.get=function(){let h=this;if(!h&&f===rt&&(h=rt),!h)return null;let p=h[d];if(p)return p;if(c){let k=c.call(this);if(k)return r.set.call(this,k),typeof h[zo]==\"function\"&&h.removeAttribute(u),k}return null},jo(f,u,r),f[i]=!0}function Yo(f,u,t){if(u)for(let r=0;r<u.length;r++)ni(f,\"on\"+u[r],t);else{let r=[];for(let i in f)i.slice(0,2)==\"on\"&&r.push(i);for(let i=0;i<r.length;i++)ni(f,r[i],t)}}var Ic=je(\"originalInstance\");function Qo(f,u){if(typeof Object.getOwnPropertySymbols!=\"function\")return;Object.getOwnPropertySymbols(f).forEach(r=>{let i=Object.getOwnPropertyDescriptor(f,r);Object.defineProperty(u,r,{get:function(){return f[r]},set:function(c){i&&(!i.writable||typeof i.set!=\"function\")||(f[r]=c)},enumerable:i?i.enumerable:!0,configurable:i?i.configurable:!0})})}var di=!1;function $o(f){di=f}function nr(f,u,t){let r=f;for(;r&&!Object.hasOwn(r,u);)r=si(r);!r&&f[u]&&(r=f);let i=je(u),c=null;if(r&&(!(c=r[i])||!Object.hasOwn(r,i))){c=r[i]=r[u];let l=r&&Dn(r,u);if(Ko(l)){let o=t(c,i,u);r[u]=function(){return o(this,arguments)},br(r[u],c),di&&Qo(c,r[u])}}return c}function Qr(f,u,t){let r=null;function i(c){let l=c.data;return l.args[l.cbIdx]=function(){c.invoke.apply(this,arguments)},r.apply(l.target,l.args),c}r=nr(f,u,c=>function(l,o){let d=t(l,o);return d.cbIdx>=0&&typeof o[d.cbIdx]==\"function\"?li(d.name,o[d.cbIdx],d,i):c.apply(l,o)})}function Jo(f,u,t){let r=null;function i(c){let l=c.data;return l.args[l.cbIdx]=function(){c.invoke.apply(this,arguments)},r.apply(l.target,l.args),c}r=nr(f,u,c=>function(l,o){let d=t(l,o);return d.cbIdx>=0&&typeof o[d.cbIdx]==\"function\"?Zone.current.scheduleMicroTask(d.name,o[d.cbIdx],d,i):c.apply(l,o)})}function br(f,u){f[je(\"OriginalDelegate\")]=u}function ai(f){return typeof f==\"function\"}function ii(f){return typeof f==\"number\"}function ec(f){f.__load_patch(\"ZoneAwarePromise\",(u,t,r)=>{let i=Object.getOwnPropertyDescriptor,c=Object.defineProperty;function l(K){if(K&&K.toString===Object.prototype.toString){let W=K.constructor&&K.constructor.name;return(W||\"\")+\": \"+JSON.stringify(K)}return K?K.toString():Object.prototype.toString.call(K)}let o=r.symbol,d=[],h=u[o(\"DISABLE_WRAPPING_UNCAUGHT_PROMISE_REJECTION\")]!==!1,p=o(\"Promise\"),k=o(\"then\"),j=\"__creationTrace__\";r.onUnhandledError=K=>{if(r.showUncaughtError()){let W=K&&K.rejection;W&&K.zone&&K.task?console.error(\"Unhandled Promise rejection:\",W instanceof Error?W.message:W,\"; Zone:\",K.zone.name,\"; Task:\",K.task&&K.task.source,\"; Value:\",W,W instanceof Error?W.stack:void 0):console.error(K)}},r.microtaskDrainDone=()=>{for(;d.length;){let K=d.shift();try{K.zone.runGuarded(()=>{throw K.throwOriginal?K.rejection:K})}catch(W){te(W)}}};let X=o(\"unhandledPromiseRejectionHandler\");function te(K){r.onUnhandledError(K);try{let W=t[X];typeof W==\"function\"&&W.call(this,K)}catch{}}function $(K){return K&&typeof K.then==\"function\"}function U(K){return K}function ce(K){return w.reject(K)}let V=o(\"state\"),m=o(\"value\"),E=o(\"finally\"),b=o(\"parentPromiseValue\"),N=o(\"parentPromiseState\"),Z=\"Promise.then\",y=null,T=!0,R=!1,F=0;function _(K,W){return I=>{try{D(K,W,I)}catch(Q){D(K,!1,Q)}}}let e=function(){let K=!1;return function(I){return function(){K||(K=!0,I.apply(null,arguments))}}},s=\"Promise resolved with itself\",g=o(\"currentTaskTrace\");function D(K,W,I){let Q=e();if(K===I)throw new TypeError(s);if(K[V]===y){let ae=null;try{(typeof I==\"object\"||typeof I==\"function\")&&(ae=I&&I.then)}catch(fe){return Q(()=>{D(K,!1,fe)})(),K}if(W!==R&&I instanceof w&&Object.hasOwn(I,V)&&Object.hasOwn(I,m)&&I[V]!==y)G(I),D(K,I[V],I[m]);else if(W!==R&&typeof ae==\"function\")try{ae.call(I,Q(_(K,W)),Q(_(K,!1)))}catch(fe){Q(()=>{D(K,!1,fe)})()}else{K[V]=W;let fe=K[m];if(K[m]=I,K[E]===E&&W===T&&(K[V]=K[N],K[m]=K[b]),W===R&&I instanceof Error){let se=t.currentTask&&t.currentTask.data&&t.currentTask.data[j];se&&c(I,g,{configurable:!0,enumerable:!1,writable:!0,value:se})}for(let se=0;se<fe.length;)L(K,fe[se++],fe[se++],fe[se++],fe[se++]);if(fe.length==0&&W==R){K[V]=F;let se=I;try{throw new Error(\"Uncaught (in promise): \"+l(I)+(I&&I.stack?`",
+    "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+    "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+    "    at a (file:///<root>/dist/legacy/server/server.mjs:65:1260)",
+    "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+    "    at e (file:///<root>/dist/legacy/server/server.mjs:50:424824)",
+    "    at a (file:///<root>/dist/legacy/server/server.mjs:50:424380)",
+    "    at u (file:///<root>/dist/legacy/server/server.mjs:50:423565)",
+    "    at IncomingMessage.<anonymous> (file:///<root>/dist/legacy/server/server.mjs:50:423847)",
+    "    at l.invokeTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:8703)",
+    "    at Cn.runTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:3324)",
+    "    at invokeTask (file:///<root>/dist/legacy/server/polyfills.server.mjs:3:9931) {",
+    "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+    "}",
+    "Node.js v24.16.0",
+    "Assertion failed: !(handle->flags & UV_HANDLE_CLOSING)",
+    ", file src\\win\\async.c, line 94"
+  ],
+  "env": {
+    "date": "2026-11-22T02:23:45.091Z",
+    "node": "v24.16.0",
+    "platform": "Windows_NT 10.0.26300 x64",
+    "packages": {
+      "@angular/core": "22.3.0",
+      "@angular/common": "22.3.0",
+      "@angular/ssr": "22.3.0",
+      "@angular/build": "22.3.0",
+      "express": "5.3.0",
+      "finalhandler": "2.1.1",
+      "zone.js": "0.16.3",
+      "fastify": "5.12.8",
+      "@sentry/node": "11.16.0"
+    }
+  }
+}

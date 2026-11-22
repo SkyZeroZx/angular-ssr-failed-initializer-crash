@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-22T02:27:53.991Z",
+  "node": "v24.16.0",
+  "platform": "Windows_NT 10.0.26300 x64",
+  "packages": {
+    "@angular/core": "22.3.0",
+    "@angular/common": "22.3.0",
+    "@angular/ssr": "22.3.0",
+    "@angular/build": "22.3.0",
+    "express": "5.3.0",
+    "finalhandler": "2.1.1",
+    "zone.js": "0.16.3",
+    "fastify": "5.12.8",
+    "@sentry/node": "11.16.0"
+  }
+}

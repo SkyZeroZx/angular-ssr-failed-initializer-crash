@@ -1,0 +1,82 @@
+[
+  {
+    "shot": 6,
+    "killRequest": "closed",
+    "msOfKillRequest": 22,
+    "secondsDown": "0.8",
+    "restartCount": 6,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 7,
+    "killRequest": "closed",
+    "msOfKillRequest": 64,
+    "secondsDown": "0.8",
+    "restartCount": 7,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 8,
+    "killRequest": "closed",
+    "msOfKillRequest": 81,
+    "secondsDown": "1.0",
+    "restartCount": 8,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 9,
+    "killRequest": "closed",
+    "msOfKillRequest": 58,
+    "secondsDown": "1.4",
+    "restartCount": 9,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 10,
+    "killRequest": "closed",
+    "msOfKillRequest": 60,
+    "secondsDown": "2.3",
+    "restartCount": 10,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 11,
+    "killRequest": "closed",
+    "msOfKillRequest": 71,
+    "secondsDown": "3.9",
+    "restartCount": 11,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 12,
+    "killRequest": "closed",
+    "msOfKillRequest": 74,
+    "secondsDown": "7.0",
+    "restartCount": 12,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 13,
+    "killRequest": "closed",
+    "msOfKillRequest": 64,
+    "secondsDown": "13.5",
+    "restartCount": 13,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 14,
+    "killRequest": "closed",
+    "msOfKillRequest": 59,
+    "secondsDown": "26.2",
+    "restartCount": 14,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 15,
+    "killRequest": "closed",
+    "msOfKillRequest": 58,
+    "secondsDown": "51.8",
+    "restartCount": 15,
+    "restartsAdded": 1
+  }
+]

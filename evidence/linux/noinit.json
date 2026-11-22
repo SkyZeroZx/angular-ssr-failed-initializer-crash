@@ -1,0 +1,1296 @@
+{
+  "env": {
+    "date": "2026-11-22T04:34:49.986Z",
+    "node": "v22.22.0",
+    "platform": "Linux 6.18.58.1-microsoft-standard-WSL2 x64",
+    "packages": {
+      "@angular/core": "22.3.0",
+      "@angular/ssr": "22.3.0",
+      "express": "5.3.0",
+      "zone.js": "0.16.3",
+      "rxjs": "7.8.2",
+      "@sentry/node": "11.16.0"
+    }
+  },
+  "rows": [
+    {
+      "shape": "commonengine-zone",
+      "call": "/sub/42",
+      "title": "component, subscribe() with no error callback",
+      "command": [
+        "node",
+        "dist/legacy-noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 97 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 20 ms",
+          "h1": "sub ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 16 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR lr {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "commonengine-zone",
+      "call": "/await/42",
+      "title": "component, async ngOnInit with await, no try/catch",
+      "command": [
+        "node",
+        "dist/legacy-noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 95 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 19 ms",
+          "h1": "await ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 17 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR lr {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "commonengine-zone",
+      "call": "/resolve/42",
+      "title": "route resolver",
+      "command": [
+        "node",
+        "dist/legacy-noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 94 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 17 ms",
+          "h1": "(no <h1>)",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 16 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR lr {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "commonengine-zone",
+      "call": "/rel/42",
+      "title": "component, relative URL, Host: localhost:4401",
+      "command": [
+        "node",
+        "dist/legacy-noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 102 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, Host: localhost:4401",
+          "result": "HTTP 200 in 19 ms",
+          "h1": "rel ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 20 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR lr {",
+        "  headers: e {",
+        "    headers: Map(7) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-security-policy' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'keep-alive' => [Array],",
+        "      'x-content-type-options' => [Array]",
+        "    },",
+        "    normalizedNames: Map(7) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-security-policy' => 'content-security-policy',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'keep-alive' => 'keep-alive',",
+        "      'x-content-type-options' => 'x-content-type-options'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 404,",
+        "  statusText: 'Not Found',",
+        "  url: 'http://localhost:4401/assets/config.json',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4401/assets/config.json: 404 Not Found',",
+        "  error: '<!DOCTYPE html>\\n' +",
+        "    '<html lang=\"en\">\\n' +",
+        "    '<head>\\n' +",
+        "    '<meta charset=\"utf-8\">\\n' +",
+        "    '<title>Error</title>\\n' +",
+        "    '</head>\\n' +",
+        "    '<body>\\n' +",
+        "    '<pre>Cannot GET /assets/config.json</pre>\\n' +",
+        "    '</body>\\n' +",
+        "    '</html>\\n'",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zone-sentry",
+      "call": "/sub/42",
+      "title": "component, subscribe() with no error callback",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit-zone/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 145 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 22 ms",
+          "h1": "sub ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 17 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR ar {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zone-sentry",
+      "call": "/await/42",
+      "title": "component, async ngOnInit with await, no try/catch",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit-zone/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 142 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 22 ms",
+          "h1": "await ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 17 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR ar {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zone-sentry",
+      "call": "/resolve/42",
+      "title": "route resolver",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit-zone/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 138 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 404 in 18 ms",
+          "h1": "(no <h1>)",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 19 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR ar {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zone-sentry",
+      "call": "/rel/42",
+      "title": "component, relative URL, Host: localhost:4401",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit-zone/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 159 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, Host: localhost:4401",
+          "result": "HTTP 200 in 25 ms",
+          "h1": "rel ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 34 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR ar {",
+        "  headers: e {",
+        "    headers: Map(7) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-security-policy' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'keep-alive' => [Array],",
+        "      'x-content-type-options' => [Array]",
+        "    },",
+        "    normalizedNames: Map(7) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-security-policy' => 'content-security-policy',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'keep-alive' => 'keep-alive',",
+        "      'x-content-type-options' => 'x-content-type-options'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 404,",
+        "  statusText: 'Not Found',",
+        "  url: 'http://localhost:4401/assets/config.json',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4401/assets/config.json: 404 Not Found',",
+        "  error: '<!DOCTYPE html>\\n' +",
+        "    '<html lang=\"en\">\\n' +",
+        "    '<head>\\n' +",
+        "    '<meta charset=\"utf-8\">\\n' +",
+        "    '<title>Error</title>\\n' +",
+        "    '</head>\\n' +",
+        "    '<body>\\n' +",
+        "    '<pre>Cannot GET /assets/config.json</pre>\\n' +",
+        "    '</body>\\n' +",
+        "    '</html>\\n'",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless",
+      "call": "/sub/42",
+      "title": "component, subscribe() with no error callback",
+      "command": [
+        "node",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 148 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 15 ms",
+          "h1": "sub ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 14 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "uncaughtException or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless",
+      "call": "/await/42",
+      "title": "component, async ngOnInit with await, no try/catch",
+      "command": [
+        "node",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 154 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 17 ms",
+          "h1": "await ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 14 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "unhandledRejection or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless",
+      "call": "/resolve/42",
+      "title": "route resolver",
+      "command": [
+        "node",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 146 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 404 in 14 ms",
+          "h1": "(no <h1>)",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 13 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless",
+      "call": "/rel/42",
+      "title": "component, relative URL, Host: localhost:4401",
+      "command": [
+        "node",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 159 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, Host: localhost:4401",
+          "result": "HTTP 200 in 18 ms",
+          "h1": "rel ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 17 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "uncaughtException or {",
+        "  headers: e {",
+        "    headers: Map(7) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-security-policy' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'keep-alive' => [Array],",
+        "      'x-content-type-options' => [Array]",
+        "    },",
+        "    normalizedNames: Map(7) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-security-policy' => 'content-security-policy',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'keep-alive' => 'keep-alive',",
+        "      'x-content-type-options' => 'x-content-type-options'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 404,",
+        "  statusText: 'Not Found',",
+        "  url: 'http://localhost:4401/assets/config.json',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4401/assets/config.json: 404 Not Found',",
+        "  error: '<!DOCTYPE html>\\n' +",
+        "    '<html lang=\"en\">\\n' +",
+        "    '<head>\\n' +",
+        "    '<meta charset=\"utf-8\">\\n' +",
+        "    '<title>Error</title>\\n' +",
+        "    '</head>\\n' +",
+        "    '<body>\\n' +",
+        "    '<pre>Cannot GET /assets/config.json</pre>\\n' +",
+        "    '</body>\\n' +",
+        "    '</html>\\n'",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-sentry",
+      "call": "/sub/42",
+      "title": "component, subscribe() with no error callback",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 133 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 25 ms",
+          "h1": "sub ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 16 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "uncaughtException or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-sentry",
+      "call": "/await/42",
+      "title": "component, async ngOnInit with await, no try/catch",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 131 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 26 ms",
+          "h1": "await ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 17 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). The promise rejected with the reason:",
+        "or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}",
+        "unhandledRejection or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-sentry",
+      "call": "/resolve/42",
+      "title": "route resolver",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 135 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 404 in 18 ms",
+          "h1": "(no <h1>)",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 17 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-sentry",
+      "call": "/rel/42",
+      "title": "component, relative URL, Host: localhost:4401",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/sentry.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 139 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, Host: localhost:4401",
+          "result": "HTTP 200 in 24 ms",
+          "h1": "rel ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 32 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "uncaughtException or {",
+        "  headers: e {",
+        "    headers: Map(7) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-security-policy' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'keep-alive' => [Array],",
+        "      'x-content-type-options' => [Array]",
+        "    },",
+        "    normalizedNames: Map(7) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-security-policy' => 'content-security-policy',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'keep-alive' => 'keep-alive',",
+        "      'x-content-type-options' => 'x-content-type-options'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 404,",
+        "  statusText: 'Not Found',",
+        "  url: 'http://localhost:4401/assets/config.json',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4401/assets/config.json: 404 Not Found',",
+        "  error: '<!DOCTYPE html>\\n' +",
+        "    '<html lang=\"en\">\\n' +",
+        "    '<head>\\n' +",
+        "    '<meta charset=\"utf-8\">\\n' +",
+        "    '<title>Error</title>\\n' +",
+        "    '</head>\\n' +",
+        "    '<body>\\n' +",
+        "    '<pre>Cannot GET /assets/config.json</pre>\\n' +",
+        "    '</body>\\n' +",
+        "    '</html>\\n'",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-exit",
+      "call": "/sub/42",
+      "title": "component, subscribe() with no error callback",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/exit-on-uncaught.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 164 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 18 ms",
+          "h1": "(no <h1>)",
+          "server": "EXITED, code 1"
+        },
+        {
+          "label": "next visitor",
+          "result": "refused (ECONNREFUSED)",
+          "server": "EXITED, code 1"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "fatal: uncaught exception, exiting: Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable"
+      ]
+    },
+    {
+      "shape": "template-zoneless-exit",
+      "call": "/await/42",
+      "title": "component, async ngOnInit with await, no try/catch",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/exit-on-uncaught.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 146 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 200 in 17 ms",
+          "h1": "await ",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 15 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "unhandledRejection or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-exit",
+      "call": "/resolve/42",
+      "title": "route resolver",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/exit-on-uncaught.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 143 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, API answers 503",
+          "result": "HTTP 404 in 14 ms",
+          "h1": "(no <h1>)",
+          "server": "alive"
+        },
+        {
+          "label": "next visitor",
+          "result": "HTTP 200 in 14 ms",
+          "server": "alive"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "ERROR or {",
+        "  headers: e {",
+        "    headers: Map(6) {",
+        "      'connection' => [Array],",
+        "      'content-length' => [Array],",
+        "      'content-type' => [Array],",
+        "      'date' => [Array],",
+        "      'etag' => [Array],",
+        "      'keep-alive' => [Array]",
+        "    },",
+        "    normalizedNames: Map(6) {",
+        "      'connection' => 'connection',",
+        "      'content-length' => 'content-length',",
+        "      'content-type' => 'content-type',",
+        "      'date' => 'date',",
+        "      'etag' => 'etag',",
+        "      'keep-alive' => 'keep-alive'",
+        "    },",
+        "    lazyInit: undefined,",
+        "    lazyUpdate: null",
+        "  },",
+        "  status: 503,",
+        "  statusText: 'Service Unavailable',",
+        "  url: 'http://127.0.0.1:4401/api/user',",
+        "  ok: false,",
+        "  type: undefined,",
+        "  redirected: false,",
+        "  responseType: 'basic',",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4401/api/user: 503 Service Unavailable',",
+        "  error: { error: 'status 503' }",
+        "}"
+      ]
+    },
+    {
+      "shape": "template-zoneless-exit",
+      "call": "/rel/42",
+      "title": "component, relative URL, Host: localhost:4401",
+      "command": [
+        "node",
+        "--import",
+        "file:///<root>/scripts/preload/exit-on-uncaught.mjs",
+        "dist/noinit/server/server.mjs"
+      ],
+      "steps": [
+        {
+          "label": "visitor, API answers 200",
+          "result": "HTTP 200 in 152 ms",
+          "server": "alive"
+        },
+        {
+          "label": "one request, Host: localhost:4401",
+          "result": "no response (connection closed) after 58 ms",
+          "h1": "",
+          "server": "EXITED, code 1"
+        },
+        {
+          "label": "next visitor",
+          "result": "refused (ECONNREFUSED)",
+          "server": "EXITED, code 1"
+        }
+      ],
+      "serverLog": [
+        "Node Express server listening on http://localhost:4000",
+        "fatal: uncaught exception, exiting: Http failure response for http://localhost:4401/assets/config.json: 404 Not Found"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "label": "baseline visitor (API answers 200)",
+    "rssMB": 64,
+    "client": "HTTP 200"
+  },
+  {
+    "label": "idle",
+    "rssMB": 64
+  },
+  {
+    "label": "100 triggering requests held open",
+    "rssMB": 97,
+    "answered": 0,
+    "held": 100,
+    "visitor": "HTTP 200",
+    "alive": true
+  },
+  {
+    "label": "300 triggering requests held open",
+    "rssMB": 129,
+    "answered": 0,
+    "held": 300,
+    "visitor": "HTTP 200",
+    "alive": true
+  },
+  {
+    "label": "8 s later, still holding",
+    "rssMB": 75,
+    "answered": 0,
+    "alive": true
+  },
+  {
+    "label": "all client sockets destroyed, 6 s later",
+    "rssMB": 76,
+    "alive": true
+  },
+  {
+    "label": "visitor after the clients gave up",
+    "rssMB": 76,
+    "client": "HTTP 200"
+  }
+]

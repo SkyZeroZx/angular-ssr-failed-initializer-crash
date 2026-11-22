@@ -1,0 +1,380 @@
+{
+  "trusted": [
+    {
+      "id": "edge-host-baseline",
+      "note": "ordinary visitor through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-Host-port",
+      "note": "Host with a port, through $host: the proxy rewrites it (control, mitigation holds)",
+      "sent": {
+        "Host": "localhost:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-httphost-Host-port",
+      "note": "the same through $http_host (control, section 5.1)",
+      "sent": {
+        "Host": "localhost:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 8080,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Port",
+      "note": "X-Forwarded-Port through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Port": "4500"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Host",
+      "note": "X-Forwarded-Host with a port through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Host": "localhost:4500"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "edge-host-Forwarded",
+      "note": "Forwarded host parameter through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "Forwarded": "host=localhost:4500"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Port-tls",
+      "note": "X-Forwarded-Port pointed at the TLS port",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Port": "4443"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4443,
+          "host": "localhost:4443",
+          "uri": "/assets/config.json",
+          "status": 400
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4443/assets/config.json: 400 Bad Request',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Port-ok",
+      "note": "X-Forwarded-Port pointed at a service that answers 200 (control)",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Port": "4502"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "HTTP 200",
+      "body": "493\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.cs",
+      "outboundHits": [
+        {
+          "port": 4502,
+          "host": "localhost:4502",
+          "uri": "/assets/config.json",
+          "status": 200
+        }
+      ],
+      "process": "alive",
+      "serverLog": []
+    }
+  ],
+  "untrusted": [
+    {
+      "id": "edge-host-baseline",
+      "note": "ordinary visitor through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-Host-port",
+      "note": "Host with a port, through $host: the proxy rewrites it (control, mitigation holds)",
+      "sent": {
+        "Host": "localhost:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-httphost-Host-port",
+      "note": "the same through $http_host (control, section 5.1)",
+      "sent": {
+        "Host": "localhost:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 8080,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Port",
+      "note": "X-Forwarded-Port through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Port": "4500"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Host",
+      "note": "X-Forwarded-Host with a port through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Host": "localhost:4500"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-Forwarded",
+      "note": "Forwarded host parameter through the $host vhost",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "Forwarded": "host=localhost:4500"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Port-tls",
+      "note": "X-Forwarded-Port pointed at the TLS port",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Port": "4443"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    },
+    {
+      "id": "edge-host-XF-Port-ok",
+      "note": "X-Forwarded-Port pointed at a service that answers 200 (control)",
+      "sent": {
+        "Host": "localhost",
+        "Accept": "text/html",
+        "X-Forwarded-Port": "4502"
+      },
+      "target": "/products/42",
+      "via": 8081,
+      "client": "timeout",
+      "body": "",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "uncaughtException TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost/assets/config.json: 404 Not Found',",
+        "  error: '<html>\\r\\n' +"
+      ]
+    }
+  ]
+}

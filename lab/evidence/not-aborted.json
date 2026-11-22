@@ -1,0 +1,51 @@
+[
+  {
+    "variant": "legacy-tight",
+    "host": "localhost:4500",
+    "clientEverClosed": false,
+    "socketWritable": false,
+    "bytesReceivedBeforeExit": 0,
+    "socketEventAfterExit": "ECONNRESET",
+    "msFromRequestToExit": 76,
+    "process": "EXITED code 1",
+    "stack": [
+      "  name: 'HttpErrorResponse',",
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)"
+    ]
+  },
+  {
+    "variant": "legacy-tight",
+    "host": "localhost:4443",
+    "clientEverClosed": false,
+    "socketWritable": false,
+    "bytesReceivedBeforeExit": 0,
+    "socketEventAfterExit": "ECONNRESET",
+    "msFromRequestToExit": 79,
+    "process": "EXITED code 1",
+    "stack": [
+      "  name: 'HttpErrorResponse',",
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)"
+    ]
+  },
+  {
+    "variant": "legacy-tight",
+    "host": "localhost:4506",
+    "clientEverClosed": false,
+    "socketWritable": false,
+    "bytesReceivedBeforeExit": 0,
+    "socketEventAfterExit": "ECONNRESET",
+    "msFromRequestToExit": 202,
+    "process": "EXITED code 3221226505",
+    "stack": [
+      "  name: 'HttpErrorResponse',",
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)"
+    ]
+  }
+]

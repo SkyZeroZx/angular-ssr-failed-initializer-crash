@@ -1,0 +1,42 @@
+[
+  {
+    "shot": 1,
+    "killRequest": "closed",
+    "msOfKillRequest": 61,
+    "secondsDown": "0.8",
+    "restartCount": 1,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 2,
+    "killRequest": "closed",
+    "msOfKillRequest": 67,
+    "secondsDown": "0.8",
+    "restartCount": 2,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 3,
+    "killRequest": "closed",
+    "msOfKillRequest": 65,
+    "secondsDown": "1.0",
+    "restartCount": 3,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 4,
+    "killRequest": "closed",
+    "msOfKillRequest": 74,
+    "secondsDown": "1.4",
+    "restartCount": 4,
+    "restartsAdded": 1
+  },
+  {
+    "shot": 5,
+    "killRequest": "closed",
+    "msOfKillRequest": 61,
+    "secondsDown": "2.3",
+    "restartCount": 5,
+    "restartsAdded": 1
+  }
+]

@@ -1,0 +1,232 @@
+{
+  "legacy": [
+    {
+      "id": "control-direct-127",
+      "note": "naming 127.0.0.1 directly: not on the allow-list",
+      "sent": {
+        "Host": "127.0.0.1:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 500",
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Error: URL with hostname &quot;127.0.0.1&quot; is not allowed.<br> &nbsp; &nbsp;at NN (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/chunk-FEFVTHEY.mjs:33:100949)<br> &nbsp; &nbsp;at sa.&lt;anonymous&gt; (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": [
+        "Error: URL with hostname \"127.0.0.1\" is not allowed."
+      ]
+    },
+    {
+      "id": "control-direct-localhost",
+      "note": "naming localhost: on the list",
+      "sent": {
+        "Host": "localhost:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "ECONNRESET",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "EXITED code 1",
+      "serverLog": [
+        "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+        "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+        "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+        "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+        "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+        "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+        "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+        "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+        "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+        "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+        "}",
+        "Node.js v24.16.0"
+      ]
+    },
+    {
+      "id": "redirect-to-403",
+      "note": "allowed origin 302s to 127.0.0.1:4500",
+      "sent": {
+        "Host": "localhost:4506",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "ECONNRESET",
+      "body": "",
+      "outboundHits": [
+        {
+          "port": 4506,
+          "host": "localhost:4506",
+          "uri": "/assets/config.json",
+          "status": 302
+        },
+        {
+          "port": 4500,
+          "host": "127.0.0.1:4500",
+          "uri": "/followed-off-the-allowlist",
+          "status": 403
+        }
+      ],
+      "process": "EXITED code 3221226505",
+      "serverLog": [
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+        "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+        "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+        "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+        "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+        "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+        "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+        "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+        "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+        "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+        "}",
+        "Node.js v24.16.0",
+        "Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.",
+        "c, line 94"
+      ]
+    },
+    {
+      "id": "redirect-to-200",
+      "note": "allowed origin 302s to 127.0.0.1:4502",
+      "sent": {
+        "Host": "localhost:4507",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\"></head>\n  <body><!--nghm-->\n    <app-root ng-version=\"22.3.0\" ngh=\"1\" ng-serve",
+      "outboundHits": [
+        {
+          "port": 4507,
+          "host": "localhost:4507",
+          "uri": "/assets/config.json",
+          "status": 302
+        },
+        {
+          "port": 4502,
+          "host": "127.0.0.1:4502",
+          "uri": "/followed-off-the-allowlist",
+          "status": 200
+        }
+      ],
+      "process": "alive",
+      "serverLog": []
+    }
+  ],
+  "fastify": [
+    {
+      "id": "control-direct-127",
+      "note": "naming 127.0.0.1 directly: not on the allow-list",
+      "sent": {
+        "Host": "127.0.0.1:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 400",
+      "body": "39\r\nHeader \"host\" with value \"127.0.0.1:4500\" is not allowed.\r\n0\r\n\r\n",
+      "outboundHits": [],
+      "process": "alive",
+      "serverLog": []
+    },
+    {
+      "id": "control-direct-localhost",
+      "note": "naming localhost: on the list",
+      "sent": {
+        "Host": "localhost:4500",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "{\"headers\":{\"headers\":{},\"normalizedNames\":{},\"lazyUpdate\":null},\"status\":403,\"statusText\":\"Forbidden\",\"url\":\"http://localhost:4500/assets/config.json\",\"ok\":false,\"redirected\":false,\"responseType\":\"basic\",\"name\":\"HttpErrorResponse\",\"message\":\"Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden\",\"error\":{\"service\":\"internal-admin\",\"secret\":\"LAB-FLAG-4500\",\"note\":\"shoul",
+      "outboundHits": [
+        {
+          "port": 4500,
+          "host": "localhost:4500",
+          "uri": "/assets/config.json",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://localhost:4500/assets/config.json: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "redirect-to-403",
+      "note": "allowed origin 302s to 127.0.0.1:4500",
+      "sent": {
+        "Host": "localhost:4506",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "{\"headers\":{\"headers\":{},\"normalizedNames\":{},\"lazyUpdate\":null},\"status\":403,\"statusText\":\"Forbidden\",\"url\":\"http://127.0.0.1:4500/followed-off-the-allowlist\",\"ok\":false,\"redirected\":true,\"responseType\":\"cors\",\"name\":\"HttpErrorResponse\",\"message\":\"Http failure response for http://127.0.0.1:4500/followed-off-the-allowlist: 403 Forbidden\",\"error\":{\"service\":\"internal-admin\",\"secret\":\"LAB-FLAG-4500\"",
+      "outboundHits": [
+        {
+          "port": 4506,
+          "host": "localhost:4506",
+          "uri": "/assets/config.json",
+          "status": 302
+        },
+        {
+          "port": 4500,
+          "host": "127.0.0.1:4500",
+          "uri": "/followed-off-the-allowlist",
+          "status": 403
+        }
+      ],
+      "process": "alive",
+      "serverLog": [
+        "  name: 'HttpErrorResponse',",
+        "  message: 'Http failure response for http://127.0.0.1:4500/followed-off-the-allowlist: 403 Forbidden',",
+        "  error: {"
+      ]
+    },
+    {
+      "id": "redirect-to-200",
+      "note": "allowed origin 302s to 127.0.0.1:4502",
+      "sent": {
+        "Host": "localhost:4507",
+        "Accept": "text/html"
+      },
+      "target": "/products/42",
+      "via": 4000,
+      "client": "HTTP 200",
+      "body": "493\r\n<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"utf-8\">\n    <title>NgCrash</title>\n    <base href=\"/\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"icon\" type=\"image/x-icon\" href=\"favicon.ico\">\n  <link rel=\"stylesheet\" href=\"styles-5INURTSO.css\" media=\"print\" data-beasties-media=\"all\"><noscript><link rel=\"stylesheet\" href=\"styles-5INURTSO.cs",
+      "outboundHits": [
+        {
+          "port": 4507,
+          "host": "localhost:4507",
+          "uri": "/assets/config.json",
+          "status": 302
+        },
+        {
+          "port": 4502,
+          "host": "127.0.0.1:4502",
+          "uri": "/followed-off-the-allowlist",
+          "status": 200
+        }
+      ],
+      "process": "alive",
+      "serverLog": []
+    }
+  ]
+}

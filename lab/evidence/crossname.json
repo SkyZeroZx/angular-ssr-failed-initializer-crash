@@ -1,0 +1,52 @@
+[
+  {
+    "id": "control-name-attacker",
+    "allowedHosts": "victim",
+    "sentHost": "attacker",
+    "note": "naming attacker directly",
+    "client": "HTTP 500",
+    "attackerLog": [],
+    "crossNameHit": false,
+    "bodyToVisitor": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error</title> </head> <body> <pre>Error: URL with hostname &quot;attacker&quot; is not allowed.<br> &nbsp; &nbsp;at NN (file:///app/dist/legacy-relati",
+    "container": "running"
+  },
+  {
+    "id": "redirect-to-attacker-200",
+    "allowedHosts": "victim",
+    "sentHost": "victim",
+    "note": "victim 302s /assets/config.json to http://attacker/stolen",
+    "client": "HTTP 200",
+    "attackerLog": [
+      "2026-11-22T03:37:55+00:00 ATTACKER host=\"attacker\" uri=\"/stolen\" -> 200"
+    ],
+    "crossNameHit": true,
+    "bodyToVisitor": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head> <meta charset=\"utf-8\"> <title>NgCrash</title> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link r",
+    "container": "running"
+  },
+  {
+    "id": "redirect-to-attacker-403",
+    "allowedHosts": "victim",
+    "sentHost": "victim:81",
+    "note": "victim:81 302s it to http://attacker/kill",
+    "client": "closed",
+    "attackerLog": [
+      "2026-11-22T03:37:55+00:00 ATTACKER host=\"attacker\" uri=\"/kill\" -> 403"
+    ],
+    "crossNameHit": true,
+    "bodyToVisitor": "",
+    "container": "exited"
+  },
+  {
+    "id": "star-name-attacker",
+    "allowedHosts": "*",
+    "sentHost": "attacker",
+    "note": "naming attacker directly, no redirect needed",
+    "client": "HTTP 200",
+    "attackerLog": [
+      "2026-11-22T03:38:02+00:00 ATTACKER host=\"attacker\" uri=\"/assets/config.json\" -> 200"
+    ],
+    "crossNameHit": true,
+    "bodyToVisitor": "<!DOCTYPE html><html lang=\"en\" data-beasties-container><head> <meta charset=\"utf-8\"> <title>NgCrash</title> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link r",
+    "container": "running"
+  }
+]

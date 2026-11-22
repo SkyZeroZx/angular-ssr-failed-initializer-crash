@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-22T02:26:45.135Z",
+  "node": "v22.22.0",
+  "platform": "Linux 6.18.58.1-microsoft-standard-WSL2 x64",
+  "packages": {
+    "@angular/core": "22.3.0",
+    "@angular/common": "22.3.0",
+    "@angular/ssr": "22.3.0",
+    "@angular/build": "22.3.0",
+    "express": "5.3.0",
+    "finalhandler": "2.1.1",
+    "zone.js": "0.16.3",
+    "fastify": "5.12.8",
+    "@sentry/node": "11.16.0"
+  }
+}

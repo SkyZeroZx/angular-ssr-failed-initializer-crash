@@ -1,0 +1,263 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "packageManager": "npm"
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "ng-crash": {
+      "projectType": "application",
+      "schematics": {},
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "tsConfig": "tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "styles": [
+              "src/styles.css"
+            ],
+            "server": "src/main.server.ts",
+            "outputMode": "server",
+            "security": {
+              "allowedHosts": []
+            },
+            "ssr": {
+              "entry": "src/server.ts"
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            },
+            "zone": {
+              "outputPath": "dist/modern-zone",
+              "polyfills": [
+                "zone.js"
+              ],
+              "fileReplacements": [
+                {
+                  "replace": "src/app/poc/change-detection.ts",
+                  "with": "src/app/poc/change-detection.zone.ts"
+                }
+              ]
+            },
+            "fastify": {
+              "outputPath": "dist/fastify",
+              "ssr": {
+                "entry": "src/server.fastify.ts"
+              }
+            },
+            "fastify-relative": {
+              "outputPath": "dist/fastify-relative",
+              "ssr": {
+                "entry": "src/server.fastify.ts"
+              },
+              "fileReplacements": [
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.relative.ts"
+                }
+              ]
+            },
+            "relative": {
+              "outputPath": "dist/relative",
+              "fileReplacements": [
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.relative.ts"
+                }
+              ]
+            },
+            "cookie": {
+              "outputPath": "dist/cookie",
+              "fileReplacements": [
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.cookie.ts"
+                }
+              ]
+            },
+            "fastify-cookie": {
+              "outputPath": "dist/fastify-cookie",
+              "ssr": {
+                "entry": "src/server.fastify.ts"
+              },
+              "fileReplacements": [
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.cookie.ts"
+                }
+              ]
+            },
+            "zone-cookie": {
+              "outputPath": "dist/zone-cookie",
+              "polyfills": [
+                "zone.js"
+              ],
+              "fileReplacements": [
+                {
+                  "replace": "src/app/poc/change-detection.ts",
+                  "with": "src/app/poc/change-detection.zone.ts"
+                },
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.cookie.ts"
+                }
+              ]
+            },
+            "noinit": {
+              "outputPath": "dist/noinit",
+              "fileReplacements": [
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.noinit.ts"
+                },
+                {
+                  "replace": "src/app/app.routes.ts",
+                  "with": "src/app/app.routes.noinit.ts"
+                }
+              ]
+            },
+            "noinit-zone": {
+              "outputPath": "dist/noinit-zone",
+              "polyfills": [
+                "zone.js"
+              ],
+              "fileReplacements": [
+                {
+                  "replace": "src/app/poc/change-detection.ts",
+                  "with": "src/app/poc/change-detection.zone.ts"
+                },
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.noinit.ts"
+                },
+                {
+                  "replace": "src/app/app.routes.ts",
+                  "with": "src/app/app.routes.noinit.ts"
+                }
+              ]
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "build-legacy": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/legacy",
+            "browser": "src/main.ts",
+            "polyfills": [
+              "zone.js"
+            ],
+            "tsConfig": "tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "styles": [
+              "src/styles.css"
+            ],
+            "server": "src/main.server.ts",
+            "prerender": false,
+            "ssr": {
+              "entry": "src/server.legacy.ts"
+            },
+            "fileReplacements": [
+              {
+                "replace": "src/app/poc/change-detection.ts",
+                "with": "src/app/poc/change-detection.zone.ts"
+              }
+            ]
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all"
+            },
+            "workaround": {
+              "outputPath": "dist/legacy-workaround",
+              "ssr": {
+                "entry": "src/server.legacy-workaround.ts"
+              }
+            },
+            "relative": {
+              "outputPath": "dist/legacy-relative",
+              "fileReplacements": [
+                {
+                  "replace": "src/app/poc/change-detection.ts",
+                  "with": "src/app/poc/change-detection.zone.ts"
+                },
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.relative.ts"
+                }
+              ]
+            },
+            "noinit": {
+              "outputPath": "dist/legacy-noinit",
+              "fileReplacements": [
+                {
+                  "replace": "src/app/poc/change-detection.ts",
+                  "with": "src/app/poc/change-detection.zone.ts"
+                },
+                {
+                  "replace": "src/app/app.config.ts",
+                  "with": "src/app/app.config.noinit.ts"
+                },
+                {
+                  "replace": "src/app/app.routes.ts",
+                  "with": "src/app/app.routes.noinit.ts"
+                }
+              ]
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "production": {
+              "buildTarget": "ng-crash:build:production"
+            },
+            "development": {
+              "buildTarget": "ng-crash:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test"
+        }
+      }
+    }
+  }
+}

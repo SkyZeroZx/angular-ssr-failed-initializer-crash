@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "h:localhost:4500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:4500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost:04500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:04500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost:004500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:004500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost:4443",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:4443",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4443,
+        "host": "localhost:4443",
+        "uri": "/assets/config.json",
+        "status": 400
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost:4506",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:4506",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4506,
+        "host": "localhost:4506",
+        "uri": "/assets/config.json",
+        "status": 302
+      },
+      {
+        "port": 4500,
+        "host": "127.0.0.1:4500",
+        "uri": "/followed-off-the-allowlist",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 3221226505",
+    "serverLog": [
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0",
+      "Assertion failed: !(handle->flags & UV_HANDLE_CLOSI",
+      "NG), file src\\win\\async.c, line 94"
+    ]
+  },
+  {
+    "id": "h:localhost:4500#",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:4500#",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost:4500?",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost:4500?",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:4500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:4500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:04500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:04500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:004500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:004500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:4443",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:4443",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4443,
+        "host": "localhost:4443",
+        "uri": "/assets/config.json",
+        "status": 400
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:4506",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:4506",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4506,
+        "host": "localhost:4506",
+        "uri": "/assets/config.json",
+        "status": 302
+      },
+      {
+        "port": 4500,
+        "host": "127.0.0.1:4500",
+        "uri": "/followed-off-the-allowlist",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 3221226505",
+    "serverLog": [
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0",
+      "Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file src\\win\\async.c, lin",
+      "e 94"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:4500#",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:4500#",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LOCALHOST:4500?",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LOCALHOST:4500?",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LocalHost:4500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:4500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LocalHost:04500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:04500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LocalHost:004500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:004500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LocalHost:4443",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:4443",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4443,
+        "host": "localhost:4443",
+        "uri": "/assets/config.json",
+        "status": 400
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LocalHost:4506",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:4506",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4506,
+        "host": "localhost:4506",
+        "uri": "/assets/config.json",
+        "status": 302
+      },
+      {
+        "port": 4500,
+        "host": "127.0.0.1:4500",
+        "uri": "/followed-off-the-allowlist",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 3221226505",
+    "serverLog": [
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0",
+      "Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), file ",
+      "src\\win\\async.c, line 94"
+    ]
+  },
+  {
+    "id": "h:LocalHost:4500#",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:4500#",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:LocalHost:4500?",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "LocalHost:4500?",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost\t:4500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:4500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost\t:04500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:04500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost\t:004500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:004500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost\t:4443",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:4443",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4443,
+        "host": "localhost:4443",
+        "uri": "/assets/config.json",
+        "status": 400
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost\t:4506",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:4506",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4506,
+        "host": "localhost:4506",
+        "uri": "/assets/config.json",
+        "status": 302
+      },
+      {
+        "port": 4500,
+        "host": "127.0.0.1:4500",
+        "uri": "/followed-off-the-allowlist",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 3221226505",
+    "serverLog": [
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0",
+      "Assertion failed: !(handle->flags & UV_H",
+      "ANDLE_CLOSING), file src\\win\\async.c, line 94"
+    ]
+  },
+  {
+    "id": "h:localhost\t:4500#",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:4500#",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h:localhost\t:4500?",
+    "note": "Host grammar",
+    "sent": {
+      "Host": "localhost\t:4500?",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h: localhost:4500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:4500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h: localhost:04500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:04500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h: localhost:004500",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:004500",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h: localhost:4443",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:4443",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4443,
+        "host": "localhost:4443",
+        "uri": "/assets/config.json",
+        "status": 400
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h: localhost:4506",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:4506",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4506,
+        "host": "localhost:4506",
+        "uri": "/assets/config.json",
+        "status": 302
+      },
+      {
+        "port": 4500,
+        "host": "127.0.0.1:4500",
+        "uri": "/followed-off-the-allowlist",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 3221226505",
+    "serverLog": [
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0",
+      "Assertion failed: !(handle->flags & UV_HANDLE_CLOSING), f",
+      "ile src\\win\\async.c, line 94"
+    ]
+  },
+  {
+    "id": "h: localhost:4500#",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:4500#",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  },
+  {
+    "id": "h: localhost:4500?",
+    "note": "Host grammar",
+    "sent": {
+      "Host": " localhost:4500?",
+      "Accept": "text/html"
+    },
+    "target": "/products/42",
+    "via": 4000,
+    "client": "ECONNRESET",
+    "body": "",
+    "outboundHits": [
+      {
+        "port": 4500,
+        "host": "localhost:4500",
+        "uri": "/assets/config.json",
+        "status": 403
+      }
+    ],
+    "process": "EXITED code 1",
+    "serverLog": [
+      "TypeError [ERR_HTTP_INVALID_HEADER_VALUE]: Invalid value \"undefined\" for header \"lazyInit\"",
+      "    at ServerResponse.setHeader (node:_http_outgoing:650:3)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:65:1260)",
+      "    at AsyncResource.runInAsyncScope (node:async_hooks:227:14)",
+      "    at e (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424824)",
+      "    at a (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:424380)",
+      "    at u (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423565)",
+      "    at IncomingMessage.<anonymous> (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/server.mjs:50:423847)",
+      "    at l.invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:8703)",
+      "    at Cn.runTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:3324)",
+      "    at invokeTask (file:///C:/Users/jaime/OneDrive/Escritorio/ng-crash/dist/legacy-relative/server/polyfills.server.mjs:3:9931) {",
+      "  code: 'ERR_HTTP_INVALID_HEADER_VALUE'",
+      "}",
+      "Node.js v24.16.0"
+    ]
+  }
+]

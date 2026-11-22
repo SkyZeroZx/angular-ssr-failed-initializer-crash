@@ -1,0 +1,81 @@
+services:
+  targets:
+    image: nginx:1.29-alpine
+    container_name: ng-lab-targets
+    volumes:
+      - ./nginx/targets.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx/lab.crt:/etc/nginx/lab.crt:ro
+      - ./nginx/lab.key:/etc/nginx/lab.key:ro
+      - ./logs:/var/log/nginx
+    ports:
+      - "127.0.0.1:4443:4443"
+      - "127.0.0.1:4500:4500"
+      - "127.0.0.1:4501:4501"
+      - "127.0.0.1:4502:4502"
+      - "127.0.0.1:4504:4504"
+      - "127.0.0.1:4505:4505"
+      - "127.0.0.1:4506:4506"
+      - "127.0.0.1:4507:4507"
+      - "127.0.0.1:4401:4401"
+      - "127.0.0.1:4601:4601"
+      - "127.0.0.1:4610:4610"
+      - "127.0.0.1:4611:4611"
+      - "127.0.0.1:4010:4000"
+
+  edge:
+    image: nginx:1.29-alpine
+    container_name: ng-lab-edge
+    volumes:
+      - ./nginx/edge.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:8081:8081"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  # The SSR server under a supervisor (suite-supervisor.mjs). network_mode shares the targets
+  # namespace, so 127.0.0.1:<port> inside the container is an internal service.
+  ssr:
+    image: node:24-alpine
+    container_name: ng-lab-ssr
+    restart: always
+    network_mode: "service:targets"
+    working_dir: /app
+    volumes:
+      - ../:/app
+    environment:
+      NG_ALLOWED_HOSTS: localhost
+    command: node dist/legacy-relative/server/server.mjs
+    depends_on:
+      - targets
+
+  # Two names on one network, for suite-crossname.mjs. Not addresses: DNS names, the way a public
+  # domain is a name.
+  victim:
+    image: nginx:1.29-alpine
+    container_name: ng-lab-victim
+    volumes:
+      - ./nginx/victim.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./logs2:/var/log/nginx
+
+  attacker:
+    image: nginx:1.29-alpine
+    container_name: ng-lab-attacker
+    volumes:
+      - ./nginx/attacker.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./logs2:/var/log/nginx
+
+  ssr2:
+    image: node:24-alpine
+    container_name: ng-lab-ssr2
+    working_dir: /app
+    volumes:
+      - ../:/app
+    environment:
+      NG_ALLOWED_HOSTS: "${SSR2_ALLOWED:-victim}"
+    command: node dist/legacy-relative/server/server.mjs
+    ports:
+      - "127.0.0.1:4020:4000"
+    depends_on:
+      - victim
+      - attacker
